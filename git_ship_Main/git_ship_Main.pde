@@ -98,6 +98,7 @@ void init(){
   
   //checksum
   healthbar = new Checksum();
+  healthbar.checksum += pow(2, 2);
   //starfield simulation
   for(int i = 0; i < stars. length; i++){
     stars[i] = new Star();
@@ -129,7 +130,9 @@ void dropOutOfWarp(){
   y = map(rndY, 0.25*height, 0.5*height, 0, 10);
   earth = new Planet(rndX, rndY, random(50, 375));
   earth.sliders();
+  location = "Planet Name";
   location = "Nerd Prime";
+  location = "SCAET Colony";
 }
 
 void noSignal(){
